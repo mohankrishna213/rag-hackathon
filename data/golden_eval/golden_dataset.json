@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the main purpose of this system or application?",
+    "ground_truth": "This is a template — replace with actual expected answers after you receive your data tomorrow."
+  },
+  {
+    "question": "What are the key components described in the documentation?",
+    "ground_truth": "Replace with expected answer based on actual documents received."
+  },
+  {
+    "question": "How should errors or failures be handled?",
+    "ground_truth": "Replace with expected answer from actual error-handling docs or code."
+  },
+  {
+    "question": "What are the security or access control rules described?",
+    "ground_truth": "Replace with expected answer from policy or config files received."
+  },
+  {
+    "question": "What configuration values are required to run this system?",
+    "ground_truth": "Replace with expected answer from README or config docs received."
+  }
+]

@@ -1,0 +1,38 @@
+# Core LLM + Orchestration
+langchain==0.2.16
+langchain-openai==0.1.25
+langchain-core==0.2.38
+langgraph==0.2.28
+langsmith==0.1.117
+
+# Azure
+azure-search-documents==11.6.0b5
+azure-identity==1.17.1
+azure-ai-inference==1.0.0b3
+openai==1.45.0
+
+# RAG Evaluation
+ragas==0.1.21
+datasets==2.20.0
+
+# Document loaders
+pypdf==4.3.1
+python-docx==1.1.2
+openpyxl==3.1.5
+pandas==2.2.2
+chardet==5.2.0
+
+# Telemetry
+applicationinsights==0.11.10
+opencensus-ext-azure==1.1.13
+
+# UI
+streamlit==1.38.0
+streamlit-chat==0.1.1
+
+# Utilities
+python-dotenv==1.0.1
+pydantic==2.9.2
+tiktoken==0.7.0
+tqdm==4.66.5
+colorlog==6.8.2
